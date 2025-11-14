@@ -57,6 +57,9 @@ kotlin {
             implementation(libs.kotlinx.coroutines.core)
             implementation(libs.kotlinx.serialization.json)
 
+            implementation(libs.data.store.core)
+            implementation(libs.data.store.preferences.core)
+
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)

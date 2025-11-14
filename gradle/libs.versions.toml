@@ -23,6 +23,8 @@ ktorClientOkhttp = "3.3.2"
 ktorClientAndroid = "3.3.1"
 ktorClientCore = "3.3.1"
 
+dataStore = "1.1.7"
+
 [libraries]
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
 kotlin-testJunit = { module = "org.jetbrains.kotlin:kotlin-test-junit", version.ref = "kotlin" }
@@ -52,6 +54,9 @@ ktor-serialization = { module = "io.ktor:ktor-serialization-kotlinx-json", versi
 
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
 
+
+data-store-core = { module = "androidx.datastore:datastore-core", version.ref = "dataStore" }
+data-store-preferences-core = { module = "androidx.datastore:datastore-preferences-core", version.ref = "dataStore" }
 [plugins]
 androidApplication = { id = "com.android.application", version.ref = "agp" }
 androidLibrary = { id = "com.android.library", version.ref = "agp" }
